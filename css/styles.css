@@ -378,7 +378,6 @@ textarea {
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 800px;
   padding-top: 100px;
 }
 .hero-badge {
@@ -406,7 +405,7 @@ textarea {
   font-size: 1.15rem;
   color: rgba(255, 255, 255, 0.85);
   margin-bottom: 32px;
-  max-width: 600px;
+  max-width: 750px;
 }
 .hero-actions {
   display: flex;
